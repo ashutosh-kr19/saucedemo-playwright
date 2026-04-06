@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Playwright
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+playwright/.auth/
+
+# Allure Reports
+allure-report/
+allure-results/
+
+# VS Code / History
+.history/
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+{
+  "user": {
+    "username": "standard_user",
+    "password": "secret_sauce"
+  },
+  "checkout": {
+    "firstName": "Ashutosh",
+    "lastName": "Kumar",
+    "postalCode": "201306"
+  }
+}
